@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f0e5">
+<meta name="description" content="Lotus Biscoff 비스코프 비스킷 상세페이지">
+<title>Lotus Biscoff | 비스코프 비스킷</title>
+<style>
+:root{color-scheme:light;--ink:#4b2e20;--red:#bd1e2d;--cream:#f8f0e5;--line:#eadbca}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#eee7df;color:var(--ink);font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",Arial,sans-serif}
+.page-shell{width:min(100%,860px);margin:0 auto;background:var(--cream);min-height:100vh;box-shadow:0 0 36px rgba(61,35,19,.08)}
+.site-header{padding:26px 32px 22px;background:#fffaf3;border-bottom:1px solid var(--line);text-align:center}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--red);font-weight:900;font-size:19px;letter-spacing:-.04em;text-decoration:none}
+.brand-mark{display:inline-grid;place-items:center;width:30px;height:30px;border:2px solid var(--red);border-radius:50%;font-family:Georgia,serif;font-style:italic;font-size:15px}
+.header-title{margin:12px 0 0;font-size:clamp(20px,4vw,28px);font-weight:800;letter-spacing:-.06em}
+.header-subtitle{margin:7px 0 0;color:#856b59;font-size:13px}
+.section-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px auto 0}
+.section-nav a{padding:8px 12px;border:1px solid #ead8c5;border-radius:999px;color:#76523d;text-decoration:none;font-size:12px;font-weight:700;transition:background .2s,color .2s,border-color .2s}
+.section-nav a:hover,.section-nav a:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
+main{width:100%}
+.detail-section{margin:0;padding:0;line-height:0;background:var(--cream);scroll-margin-top:16px}
+.detail-section img{display:block;width:100%;height:auto;margin:0;object-fit:contain}
+.site-footer{padding:26px 18px 30px;text-align:center;background:#fffaf3;border-top:1px solid var(--line);color:#8a7565;font-size:12px;line-height:1.7}
+.site-footer a{color:var(--red);font-weight:700;text-decoration:none}
+.to-top{position:fixed;right:max(18px,calc((100vw - 900px)/2));bottom:20px;z-index:5;width:44px;height:44px;border:0;border-radius:50%;background:var(--red);color:#fff;font-size:19px;box-shadow:0 5px 18px rgba(70,20,20,.2);cursor:pointer}
+.to-top:hover{background:#951827}
+@media(max-width:600px){.site-header{padding:21px 14px 18px}.section-nav{gap:6px}.section-nav a{padding:7px 10px;font-size:11px}.site-footer{padding:22px 14px}.to-top{right:12px;bottom:12px;width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+<a class="brand" href="../index.html" aria-label="포트폴리오 첫 화면으로 이동"><span class="brand-mark">B</span><span>Lotus Biscoff</span></a>
+<h1 class="header-title">비스코프 비스킷 상세페이지</h1>
+<p class="header-subtitle">바삭한 한 입에 담긴 카라멜 풍미를 만나보세요.</p>
+<nav class="section-nav" aria-label="상세페이지 바로가기">
+<a href="#hook">제품 소개</a><a href="#features">제품 특징</a><a href="#info">제품 정보</a><a href="#faq">FAQ</a><a href="#purchase">구매 안내</a>
+</nav>
+</header>
+<main>
+<section class="detail-section" id="hook" aria-label="제품의 첫인상을 보여주는 메인 비주얼"><img src="img/01%20%C2%B7%20%E2%91%A0%ED%9B%84%ED%82%B9.png" alt="제품의 첫인상을 보여주는 메인 비주얼" fetchpriority="high" decoding="async"></section>
+<section class="detail-section" aria-label="제품을 고를 때의 고민과 공감"><img src="img/02%20%C2%B7%20%EA%B3%B5%EA%B0%90%20%EC%B6%94%EA%B0%80%20%EC%8B%9C%EC%95%88%20(%EB%8C%80%ED%99%94%ED%98%95).gif" alt="제품을 고를 때의 고민과 공감" loading="lazy" decoding="async"></section>
+<section class="detail-section" aria-label="제품이 제안하는 해결 포인트"><img src="img/03%20%C2%B7%20%E2%91%A2%ED%95%B4%EA%B2%B0.png" alt="제품이 제안하는 해결 포인트" loading="lazy" decoding="async"></section>
+<section class="detail-section" id="features" aria-label="제품의 특징과 선택 근거"><img src="img/04%20%C2%B7%20%E2%91%A3%EA%B7%BC%EA%B1%B0.png" alt="제품의 특징과 선택 근거" loading="lazy" decoding="async"></section>
+<section class="detail-section" aria-label="제품 표시사항과 영양정보"><img src="img/05%20%C2%B7%20%E2%91%A3%EA%B7%BC%EA%B1%B0%20%C2%B7%20%EC%A0%9C%ED%92%88%20%ED%91%9C%EC%8B%9C%EC%82%AC%ED%95%AD%C2%B7%EC%98%81%EC%96%91%EC%A0%95%EB%B3%B4.png" alt="제품 표시사항과 영양정보" loading="lazy" decoding="async"></section>
+<section class="detail-section" aria-label="실제 시식 후기"><img src="img/07%20%C2%B7%20%E2%91%A3%EA%B7%BC%EA%B1%B0%20%C2%B7%20%EC%8B%A4%EC%A0%9C%20%EC%8B%9C%EC%8B%9D%20%ED%9B%84%EA%B8%B0.png" alt="실제 시식 후기" loading="lazy" decoding="async"></section>
+<section class="detail-section" id="info" aria-label="판매 구성과 용량 정보"><img src="img/08%20%C2%B7%20%E2%91%A4%EC%A0%95%EB%B3%B4%20%C2%B7%20%ED%8C%90%EB%A7%A4%20%EA%B5%AC%EC%84%B1.png" alt="판매 구성과 용량 정보" loading="lazy" decoding="async"></section>
+<section class="detail-section" aria-label="개별 포장과 즐기는 방법"><img src="img/09%20%C2%B7%20%E2%91%A3%EA%B7%BC%EA%B1%B0%20%C2%B7%20%ED%8F%AC%EC%9E%A5%C2%B7%EC%A6%90%EA%B8%B0%EB%8A%94%20%EB%B2%95.png" alt="개별 포장과 즐기는 방법" loading="lazy" decoding="async"></section>
+<section class="detail-section" aria-label="일상에서 즐기는 비스코프"><img src="img/10%20%C2%B7%20%E2%91%A4%EC%A0%95%EB%B3%B4%20%C2%B7%20%EC%9D%BC%EC%83%81%20%EC%82%AC%EC%9A%A9%EC%BB%B7.gif" alt="일상에서 즐기는 비스코프" loading="lazy" decoding="async"></section>
+<section class="detail-section" id="faq" aria-label="자주 묻는 질문"><img src="img/11%20%C2%B7%20%E2%91%A4%EC%A0%95%EB%B3%B4%20%C2%B7%20FAQ.png" alt="자주 묻는 질문" loading="lazy" decoding="async"></section>
+<section class="detail-section" id="purchase" aria-label="구매 안내"><img src="img/12%20%C2%B7%20%E2%91%A5%EA%B5%AC%EB%A7%A4%EC%9C%A0%EB%8F%84.png" alt="구매 안내" loading="lazy" decoding="async"></section>
+</main>
+<footer class="site-footer">
+<p>Lotus Biscoff 비스코프 비스킷 상세페이지</p>
+<a href="../index.html">포트폴리오 첫 화면으로 돌아가기</a>
+</footer>
+</div>
+<button class="to-top" type="button" aria-label="맨 위로 이동" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+</body>
+</html>
