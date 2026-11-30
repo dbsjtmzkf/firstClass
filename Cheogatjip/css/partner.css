@@ -88,3 +88,8 @@
 .partner-page .support-circle-front small {
     font-size: 12px;
 }
+
+
+/* 해외매장 페이지와 동일한 단색 히어로 배경 */
+.partner-page-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
+@media(max-width:580px){.partner-page-hero{height:264px;min-height:264px;padding:0}}
