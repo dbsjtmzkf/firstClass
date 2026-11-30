@@ -2,3 +2,8 @@
 /* 창업안내 상단 영역 가운데 정렬 */
 .franchise-hero-inner{text-align:center}
 .franchise-breadcrumb{justify-content:center}
+
+
+/* Overseas-style plain hero background */
+.franchise-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
+@media(max-width:580px){.franchise-hero{height:264px;min-height:264px;padding:0}}
