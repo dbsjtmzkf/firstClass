@@ -1819,3 +1819,11 @@ background: #fff;
 #wrap .site-header .main-nav .nav-item > a {
     pointer-events: auto !important;
 }
+
+/* Menu image cards: show hand cursor over all four requested menu images */
+#wrap .menu-card,
+#wrap .menu-card *,
+#wrap .menu-card-image,
+#wrap .menu-card-image img {
+    cursor: pointer !important;
+}
