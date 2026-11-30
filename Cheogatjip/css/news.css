@@ -7,9 +7,3 @@
 /* Overseas-style plain hero background */
 .news-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
 @media(max-width:580px){.news-hero{height:264px;min-height:264px;padding:0}}
-
-
-/* Force the same empty dark hero band used by overseas.html */
-main .news-hero{display:block!important;position:relative!important;box-sizing:border-box!important;width:100%!important;height:390px!important;min-height:390px!important;max-height:390px!important;margin:0!important;padding:0!important;overflow:hidden!important;background:#2c2623!important;background-image:none!important;border:0!important;color:transparent!important}
-main .news-hero::before,main .news-hero::after{display:none!important;content:none!important}
-@media(max-width:580px){main .news-hero{height:264px!important;min-height:264px!important;max-height:264px!important}}
