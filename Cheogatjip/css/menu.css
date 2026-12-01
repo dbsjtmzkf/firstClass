@@ -87,3 +87,7 @@
 .menu-page-hero .menu-page-hero-inner p,
 .menu-page-hero .menu-page-hero-inner .breadcrumb { text-align:center !important; }
 .menu-page-hero .breadcrumb { justify-content:center !important; }
+
+
+/* 히어로 콘텐츠 세로·가로 중앙 정렬 */
+.menu-page-hero{display:flex;align-items:center;justify-content:center}.menu-page-hero .menu-page-hero-inner{width:100%;margin:0 auto}
