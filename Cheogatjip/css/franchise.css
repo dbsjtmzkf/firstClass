@@ -7,3 +7,9 @@
 /* Overseas-style plain hero background */
 .franchise-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
 @media(max-width:580px){.franchise-hero{height:264px;min-height:264px;padding:0}}
+
+
+/* 히어로 텍스트 세로 중앙 정렬 */
+.franchise-hero{display:flex;align-items:center}
+.franchise-hero-inner{width:100%;text-align:center}
+.franchise-breadcrumb{justify-content:center}
