@@ -106,3 +106,7 @@
 .partner-page-hero .partner-page-hero-inner p,
 .partner-page-hero .partner-page-hero-inner .breadcrumb { text-align:center !important; }
 .partner-page-hero .breadcrumb { justify-content:center !important; }
+
+
+/* 히어로 콘텐츠 세로·가로 중앙 정렬 */
+.partner-page-hero{display:flex;align-items:center;justify-content:center}.partner-page-hero .partner-page-hero-inner{width:min(100%,1100px);margin:0 auto}
