@@ -22,3 +22,6 @@
 
 /* 히어로 콘텐츠 세로·가로 중앙 정렬 */
 .store-page-hero{display:flex;align-items:center;justify-content:center}.store-page-hero .store-page-hero-inner{width:100%;margin:0 auto}
+
+/* 매장안내 히어로 제목만 흰색 적용 */
+.store-page-hero .store-page-hero-inner h1{color:#fff !important}
