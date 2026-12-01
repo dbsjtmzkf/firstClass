@@ -18,3 +18,7 @@
 .store-page-hero .store-page-hero-inner p,
 .store-page-hero .store-page-hero-inner .breadcrumb { text-align:center !important; }
 .store-page-hero .breadcrumb { justify-content:center !important; }
+
+
+/* 히어로 콘텐츠 세로·가로 중앙 정렬 */
+.store-page-hero{display:flex;align-items:center;justify-content:center}.store-page-hero .store-page-hero-inner{width:100%;margin:0 auto}
