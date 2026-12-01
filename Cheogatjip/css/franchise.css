@@ -15,3 +15,5 @@
 .franchise-breadcrumb{justify-content:center}
 /* 창업 비용 안내 문구 왼쪽 정렬 */
 .franchise-cost-panel h3{text-align:left !important}
+/* 전역 본문 가운데 정렬보다 우선해 창업 비용 제목 왼쪽 정렬 */
+#wrap main .franchise-cost-section .franchise-cost-panel h3{text-align:left !important}
