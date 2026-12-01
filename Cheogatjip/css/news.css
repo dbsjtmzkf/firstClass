@@ -15,3 +15,7 @@
 .news-hero .news-hero-inner p,
 .news-hero .news-hero-inner .news-breadcrumb { text-align:center !important; }
 .news-hero .news-breadcrumb { justify-content:center !important; }
+
+
+/* 히어로 콘텐츠 세로·가로 중앙 정렬 */
+.news-hero{display:flex;align-items:center;justify-content:center}.news-hero .news-hero-inner{width:100%;margin:0 auto}
