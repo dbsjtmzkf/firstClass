@@ -1,18 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>호빵</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="장현서의 웹·게임 개발 포트폴리오">
+  <title>Portfolio | 장현서</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap');
+    :root{--ink:#202124;--muted:#777b83;--line:#e8e8e8;--accent:#ff684d;--paper:#fff;--soft:#f7f7f5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font-family:'DM Sans','Noto Sans KR',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+    header{height:82px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:20}.nav{display:flex;align-items:center;justify-content:space-between}.logo{font-size:19px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--accent)}nav{display:flex;gap:30px}nav a{font-size:12px;font-weight:700;letter-spacing:1.1px;color:#555;transition:.2s}nav a:hover{color:var(--accent)}
+    .hero{padding:105px 0 100px;border-bottom:1px solid var(--line)}.eyebrow{font-size:12px;font-weight:800;letter-spacing:2.5px;color:var(--accent);text-transform:uppercase}.hero h1{font-size:clamp(64px,11vw,132px);line-height:.98;letter-spacing:-8px;margin:24px 0 28px;font-weight:800}.hero h1 span{color:var(--accent)}.hero-copy{font-size:18px;color:#555;max-width:620px;word-break:keep-all}.hero-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:65px}.hero-note{font-size:12px;letter-spacing:1.3px;color:#999}.scroll-link{font-size:12px;font-weight:800;letter-spacing:1px;border-bottom:1px solid var(--ink);padding-bottom:7px}
+    section{padding:100px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:start;margin-bottom:48px}.section-no{font-size:12px;color:var(--accent);font-weight:800;letter-spacing:1.5px}.section-title{font-size:clamp(38px,6vw,64px);line-height:1.05;letter-spacing:-3px;margin:10px 0 0}.section-desc{max-width:390px;color:var(--muted);font-size:14px;word-break:keep-all}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:start}.about-lead{font-size:clamp(23px,3vw,34px);line-height:1.55;letter-spacing:-1.2px;font-weight:700;word-break:keep-all;margin:0 0 25px}.about-text{color:#70747b;font-size:14px;max-width:570px;word-break:keep-all}.profile{background:var(--soft);padding:30px}.profile h3{font-size:13px;letter-spacing:1.5px;margin:0 0 22px}.profile-row{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid #e6e6e3;font-size:13px}.profile-row:last-child{border:0}.profile-row span:first-child{color:#8a8d91}.profile-row span:last-child{font-weight:700;text-align:right}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{border:1px solid var(--line);padding:25px;min-height:150px;transition:.25s}.skill:hover{border-color:var(--accent);transform:translateY(-4px)}.skill small{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:1.4px}.skill h3{font-size:20px;margin:12px 0 7px}.skill p{font-size:12px;color:var(--muted);margin:0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}.project{border:1px solid var(--line);transition:.25s;overflow:hidden}.project:hover{transform:translateY(-6px);box-shadow:0 18px 45px #20212412}.project-art{height:290px;padding:25px;display:flex;align-items:center;justify-content:center;overflow:hidden}.art-chicken{background:#f5eee5}.art-biscoff{background:#eee1d0}.browser{width:88%;height:205px;background:white;border-radius:8px;box-shadow:0 15px 35px #00000018;overflow:hidden}.browser-bar{height:20px;background:#f1f1f1;display:flex;align-items:center;gap:4px;padding:0 9px}.browser-bar i{width:5px;height:5px;border-radius:50%;background:#c8c8c8}.chicken-screen{padding:20px;background:#fffaf4;height:calc(100% - 20px);text-align:center}.chicken-screen b{font-size:23px;color:#4a281b;display:block;margin-top:12px}.chicken-screen span{display:block;color:#9b5d37;font-size:9px;letter-spacing:2px}.chicken-shape{width:64px;height:64px;border-radius:50%;background:#e5a34e;margin:10px auto 0;box-shadow:12px 8px 0 #f0c77d,-10px 12px 0 #d98a38}.biscoff-screen{height:calc(100% - 20px);padding:20px;background:#6d3926;color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:center}.biscoff-screen small{letter-spacing:2px;color:#f4d6ad;font-size:9px}.biscoff-screen strong{font-family:Georgia,serif;font-size:29px;line-height:1.05;margin:12px 0}.biscoff-screen span{font-size:9px;color:#f4d6ad}.project-info{padding:25px 27px 28px}.project-meta{font-size:10px;color:var(--accent);font-weight:800;letter-spacing:1.5px}.project-info h3{font-size:25px;letter-spacing:-1px;margin:8px 0}.project-info p{font-size:13px;color:var(--muted);margin:0 0 22px;word-break:keep-all}.project-link{font-size:11px;font-weight:800;letter-spacing:1px;border-bottom:1px solid #222;padding-bottom:5px}.more-projects{margin-top:42px;padding:24px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center}.more-projects p{font-size:13px;color:var(--muted);margin:0}.mini-links{display:flex;flex-wrap:wrap;gap:18px}.mini-links a{font-size:12px;font-weight:700;border-bottom:1px solid #bbb;padding-bottom:3px}
+    .contact{background:var(--soft);padding:65px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h3{font-size:clamp(30px,5vw,52px);letter-spacing:-2px;margin:0}.contact p{font-size:13px;color:var(--muted);margin:8px 0 0}.contact-mark{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:1.5px}
+    footer{padding:28px 0;color:#999;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:760px){header{height:auto;padding:18px 0}.nav{align-items:flex-start;gap:15px;flex-direction:column}nav{gap:15px;flex-wrap:wrap}nav a{font-size:10px}.hero{padding:75px 0}.hero h1{letter-spacing:-4px}.hero-bottom{margin-top:45px}.section-head{display:block}.section-desc{margin-top:20px}.about-grid{grid-template-columns:1fr;gap:35px}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.project-art{height:250px}.contact{padding:35px;display:block}.contact-mark{display:block;margin-top:28px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:8px}}
+    @media(max-width:420px){.wrap{width:calc(100% - 34px)}.skills{grid-template-columns:1fr}.hero h1{font-size:62px}.project-art{height:220px}.browser{height:175px}.contact{padding:28px}}
+  </style>
 </head>
 <body>
-    <h1>hello Github</h1>
-    <a href="m/login.html">버거킹 로그인 UI</a>
-    <a href="m/login2.html">버거킹 로그인 UI - 2</a>
-    <a href="m/password.html">버거킹 비밀번호 재설정 UI - 1</a>
-    <a href="op/login.html">넷플릭스 로그인 UI</a>
-    <a href="Cheogatjip/index.html">처갓집리뉴얼포트폴리오</a>
-    <a href="Cheogatjip/menu.html">처갓집 메뉴안내 서브페이지</a>
-    <a href="Lotus%20Biscoff/index.html">Lotus Biscoff 상세페이지</a>
+  <header><div class="wrap nav"><a class="logo" href="#home">H<span>.</span> PORTFOLIO</a><nav aria-label="주요 메뉴"><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#work">PROJECTS</a><a href="#contact">CONTACT</a></nav></div></header>
+  <main>
+    <div class="wrap">
+      <section class="hero" id="home">
+        <div class="eyebrow">Web · Game · Creative</div>
+        <h1>MY<br><span>PORTFOLIO.</span></h1>
+        <p class="hero-copy">안녕하세요. 아이디어를 화면으로 구현하고, 문제를 해결하며 성장하는 개발자 장현서입니다.</p>
+        <div class="hero-bottom"><span class="hero-note">DESIGNING · DEVELOPING · LEARNING</span><a class="scroll-link" href="#about">SCROLL TO EXPLORE ↓</a></div>
+      </section>
+      <section id="about">
+        <div class="section-head"><div><div class="section-no">01 / ABOUT ME</div><h2 class="section-title">About me.</h2></div><p class="section-desc">관심 있는 분야를 직접 만들고 실험하면서 새로운 기술을 익히고 있습니다.</p></div>
+        <div class="about-grid">
+          <div><p class="about-lead">작은 아이디어도 직접 실행해 보며, 완성도를 높이는 과정을 중요하게 생각합니다.</p><p class="about-text">웹 페이지 제작과 게임 프로그래밍에 관심이 있습니다. HTML, CSS를 활용한 웹 콘텐츠 제작부터 Unity를 이용한 게임 개발까지 다양한 작업을 경험하고 있습니다. 작업 중 발생한 문제를 하나씩 확인하고 해결하며 꾸준히 배우고 있습니다.</p></div>
+          <div class="profile"><h3>PROFILE</h3><div class="profile-row"><span>NAME</span><span>장현서</span></div><div class="profile-row"><span>EDUCATION</span><span>대경생활과학고등학교</span></div><div class="profile-row"><span>INTEREST</span><span>Web · Game Development</span></div><div class="profile-row"><span>TOOLS</span><span>VS Code · Figma · Unity</span></div></div>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="section-head"><div><div class="section-no">02 / SKILLS</div><h2 class="section-title">What I use.</h2></div><p class="section-desc">프로젝트와 학습 과정에서 사용하거나 익히고 있는 기술입니다.</p></div>
+        <div class="skills">
+          <article class="skill"><small>01 / WEB</small><h3>HTML · CSS</h3><p>웹 페이지 구조 설계와 스타일 구현</p></article>
+          <article class="skill"><small>02 / SCRIPT</small><h3>JavaScript</h3><p>웹 페이지 동작과 인터랙션 구현 학습</p></article>
+          <article class="skill"><small>03 / PROGRAMMING</small><h3>Python · C++</h3><p>프로그래밍 기초와 문제 해결 학습</p></article>
+          <article class="skill"><small>04 / GAME</small><h3>Unity</h3><p>게임 오브젝트와 기본 기능 구현 경험</p></article>
+          <article class="skill"><small>05 / DESIGN</small><h3>Figma</h3><p>화면 구성과 UI 시안 제작</p></article>
+          <article class="skill"><small>06 / WORKFLOW</small><h3>GitHub</h3><p>프로젝트 파일 관리와 웹 배포</p></article>
+        </div>
+      </section>
+      <section id="work">
+        <div class="section-head"><div><div class="section-no">03 / SELECTED WORK</div><h2 class="section-title">Projects.</h2></div><p class="section-desc">기획부터 디자인, 구현까지 직접 참여한 작업을 소개합니다.</p></div>
+        <div class="projects">
+          <article class="project"><a href="Cheogatjip/index.html" aria-label="처갓집양념치킨 리뉴얼 프로젝트 보기"><div class="project-art art-chicken"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="chicken-screen"><span>CHEOGAJIP</span><b>처갓집양념치킨</b><div class="chicken-shape"></div></div></div></div></a><div class="project-info"><div class="project-meta">WEB RENEWAL · HTML / CSS / JS</div><h3>처갓집양념치킨 웹사이트 리뉴얼</h3><p>브랜드의 메뉴와 매장, 이벤트 콘텐츠를 구성한 PC 중심 웹사이트 리뉴얼 프로젝트입니다.</p><a class="project-link" href="Cheogatjip/index.html">VIEW PROJECT ↗</a></div></article>
+          <article class="project"><a href="Lotus%20Biscoff/index.html" aria-label="Lotus Biscoff 상세페이지 프로젝트 보기"><div class="project-art art-biscoff"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="biscoff-screen"><small>LOTUS</small><strong>BISCOFF<br>ORIGINAL</strong><span>A MOMENT OF DELIGHT</span></div></div></div></a><div class="project-info"><div class="project-meta">PRODUCT DETAIL · WEB DESIGN</div><h3>Lotus Biscoff 상세페이지</h3><p>제품의 특징과 브랜드 분위기를 전달하도록 구성한 비스코프 제품 상세페이지입니다.</p><a class="project-link" href="Lotus%20Biscoff/index.html">VIEW PROJECT ↗</a></div></article>
+        </div>
+        <div class="more-projects"><p>OTHER PRACTICE WORK</p><div class="mini-links"><a href="m/login.html">Burger King UI</a><a href="m/login2.html">Login UI 02</a><a href="m/password.html">Password UI</a><a href="op/login.html">Netflix UI</a></div></div>
+      </section>
+      <section id="contact">
+        <div class="section-no">04 / CONTACT</div><div class="contact"><div><h3>Let's make<br>something great.</h3><p>방문해 주셔서 감사합니다.</p></div><span class="contact-mark">THANK YOU FOR VISITING ↗</span></div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 JANG HYEONSEO. PORTFOLIO.</span><span>Made with HTML · CSS</span></div></footer>
 </body>
 </html>
