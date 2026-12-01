@@ -8,3 +8,8 @@
 /* Overseas-style plain hero background */
 .cheodolika-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
 @media(max-width:580px){.cheodolika-hero{height:264px;min-height:264px;padding:0}}
+
+
+/* 히어로 텍스트 세로 중앙 정렬 */
+.cheodolika-hero{display:flex;align-items:center}
+.cheodolika-hero-inner{width:100%}
