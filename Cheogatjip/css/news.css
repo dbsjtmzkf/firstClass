@@ -19,3 +19,8 @@
 
 /* 히어로 콘텐츠 세로·가로 중앙 정렬 */
 .news-hero{display:flex;align-items:center;justify-content:center}.news-hero .news-hero-inner{width:100%;margin:0 auto}
+
+
+/* 이벤트 상태 탭(진행중 이벤트·종료 이벤트) 모서리 둥글게 */
+.news-status-tabs{border-radius:999px !important;overflow:hidden}
+.news-status-tabs button{border-radius:999px !important}
