@@ -110,3 +110,5 @@
 
 /* 히어로 콘텐츠 세로·가로 중앙 정렬 */
 .partner-page-hero{display:flex;align-items:center;justify-content:center}.partner-page-hero .partner-page-hero-inner{width:min(100%,1100px);margin:0 auto}
+/* 상생이야기 카드 이모티콘 가운데 정렬 */
+.partner-story-card .story-symbol{margin:26px auto 20px !important}
