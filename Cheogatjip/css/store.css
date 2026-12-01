@@ -10,3 +10,11 @@
 /* Overseas-style plain hero background */
 .store-page-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
 @media(max-width:580px){.store-page-hero{height:264px;min-height:264px;padding:0}}
+
+
+/* 히어로 텍스트 가운데 정렬 */
+.store-page-hero .store-page-hero-inner,
+.store-page-hero .store-page-hero-inner h1,
+.store-page-hero .store-page-hero-inner p,
+.store-page-hero .store-page-hero-inner .breadcrumb { text-align:center !important; }
+.store-page-hero .breadcrumb { justify-content:center !important; }
