@@ -13,3 +13,5 @@
 /* 히어로 텍스트 세로 중앙 정렬 */
 .cheodolika-hero{display:flex;align-items:center}
 .cheodolika-hero-inner{width:100%}
+/* 처돌이카 활동 소개 카드 이모티콘 가운데 정렬 */
+.cd-activity-icon{margin:0 auto 24px !important}
