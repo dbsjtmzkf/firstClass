@@ -13,3 +13,5 @@
 .franchise-hero{display:flex;align-items:center}
 .franchise-hero-inner{width:100%;text-align:center}
 .franchise-breadcrumb{justify-content:center}
+/* 창업 비용 안내 문구 왼쪽 정렬 */
+.franchise-cost-panel h3{text-align:left !important}
