@@ -79,3 +79,11 @@
 /* Overseas-style plain hero background */
 .menu-page-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
 @media(max-width:580px){.menu-page-hero{height:264px;min-height:264px;padding:0}}
+
+
+/* 히어로 텍스트 가운데 정렬 */
+.menu-page-hero .menu-page-hero-inner,
+.menu-page-hero .menu-page-hero-inner h1,
+.menu-page-hero .menu-page-hero-inner p,
+.menu-page-hero .menu-page-hero-inner .breadcrumb { text-align:center !important; }
+.menu-page-hero .breadcrumb { justify-content:center !important; }
