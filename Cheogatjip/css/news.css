@@ -7,3 +7,11 @@
 /* Overseas-style plain hero background */
 .news-hero{height:390px;min-height:390px;padding:0;background:#2c2623;border:0;color:#fff}
 @media(max-width:580px){.news-hero{height:264px;min-height:264px;padding:0}}
+
+
+/* 히어로 텍스트 가운데 정렬 */
+.news-hero .news-hero-inner,
+.news-hero .news-hero-inner h1,
+.news-hero .news-hero-inner p,
+.news-hero .news-hero-inner .news-breadcrumb { text-align:center !important; }
+.news-hero .news-breadcrumb { justify-content:center !important; }
